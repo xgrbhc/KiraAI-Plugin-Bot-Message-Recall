@@ -1,0 +1,32 @@
+{
+  "admin_users": {
+    "name": "管理员 QQ",
+    "type": "list",
+    "default": [],
+    "hint": "允许执行撤回操作的 QQ 号列表，一行一个。为空时所有撤回入口都会拒绝执行。"
+  },
+  "tool_enabled": {
+    "name": "启用 LLM 工具",
+    "type": "switch",
+    "default": true,
+    "hint": "是否向 LLM 暴露 recall_bot_message 工具。关闭后聊天命令仍可使用。"
+  },
+  "verify_bot_sender": {
+    "name": "校验 bot 发送者",
+    "type": "switch",
+    "default": true,
+    "hint": "撤回前校验目标消息是否由当前 bot 发送，建议保持开启，避免误撤他人消息。"
+  },
+  "strict_session_check": {
+    "name": "严格校验会话",
+    "type": "switch",
+    "default": true,
+    "hint": "撤回前校验目标消息是否属于当前会话。群聊可严格校验群号；私聊在平台未返回对端字段时只校验私聊类型。"
+  },
+  "audit_log_enabled": {
+    "name": "启用审计日志",
+    "type": "switch",
+    "default": true,
+    "hint": "记录每次撤回尝试到 data/plugin_data/bot_message_recall/audit.jsonl，便于事后排查。"
+  }
+}

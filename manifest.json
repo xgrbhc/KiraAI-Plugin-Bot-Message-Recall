@@ -1,0 +1,15 @@
+{
+  "display_name": "Bot Message Recall",
+  "plugin_id": "bot_message_recall",
+  "version": "1.0.0",
+  "author": "xgrbhc",
+  "description": "允许管理员通过 QQ 回复命令或 LLM 工具撤回 bot 自己发送的消息。",
+  "repo": "https://github.com/xgrbhc/KiraAI-Plugin-Bot-Message-Recall.git",
+  "tags": ["qq", "admin", "moderation", "tools"],
+  "locales": {
+    "zh": {
+      "display_name": "Bot 消息撤回",
+      "description": "允许管理员通过 QQ 回复命令或 LLM 工具撤回 bot 自己发送的消息。"
+    }
+  }
+}
